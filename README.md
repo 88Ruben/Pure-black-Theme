@@ -1,13 +1,23 @@
 # Pure Black
 
-A pure black BetterDiscord theme, based on [Midnight](https://github.com/refact0r/midnight-discord), with all accents switched to gray (mentions, links, buttons) for a sober, minimalist look.
+A minimalist, fully black BetterDiscord theme with monochrome gray accents instead of Discord's classic blue.
+
+Forked and substantially modified from [Midnight](https://github.com/refact0r/midnight-discord) by refact0r (MIT License).
+
+## What's original in this fork
+
+- Custom thin gray scrollbar
+- Gray accent bar on message hover
+- Custom DM button icon (inline SVG, not from the original theme's assets)
+- Recolored typing indicator dots
+- Fully black + monochrome gray color palette (no blue chroma)
+- Repositioned user panel and window controls
 
 ## Preview
 
 - Fully black background (`#000000`)
 - Gray accents instead of Discord's classic blue
-- Repositioned user panel
-- Based on refact0r's Midnight theme
+- Custom scrollbar and message hover effects
 
 ## Installation
 
@@ -24,4 +34,4 @@ Created by Erska.
 
 ## Credits
 
-Based on [Midnight Discord](https://github.com/refact0r/midnight-discord) by refact0r.
+Base theme: [Midnight Discord](https://github.com/refact0r/midnight-discord) by refact0r, used under the MIT License. See [LICENSE](https://github.com/refact0r/midnight-discord/blob/main/LICENSE) for the original terms.
